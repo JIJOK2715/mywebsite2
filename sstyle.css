@@ -1,0 +1,195 @@
+/* 기존 눈갱 배경 유지 */
+body {
+    background-color: #ff00ff;
+    color: #00ff00;
+    font-family: "궁서", "Gungsuh", "Comic Sans MS", cursive;
+    cursor: crosshair;
+    overflow-x: hidden;
+}
+
+.crazy-marquee {
+    background-color: yellow;
+    color: red;
+    font-size: 12px;
+    padding: 2px;
+}
+
+#search-container {
+    position: absolute;
+    top: 30%;
+    left: 10%;
+    transform: rotate(-15deg);
+    z-index: 999; /* 버튼이 밑으로 안 숨게 맨 위로 */
+}
+
+#search-input {
+    background-color: black;
+    color: darkblue;
+    border: 7px dashed orange;
+    width: 80px;
+    height: 20px;
+}
+
+#runaway-btn {
+    position: relative;
+    background-color: cyan;
+    color: magenta;
+    border: 3px solid red;
+    padding: 2px;
+    font-size: 10px;
+    cursor: help;
+}
+
+.content-box {
+    margin-top: 250px;
+    padding: 20px;
+    background-image: repeating-linear-gradient(45deg, yellow, yellow 15px, red 15px, red 30px);
+    border: 10px dotted lime;
+}
+
+.blinking-text {
+    animation: blinker 0.1s linear infinite;
+    font-size: 40px;
+    text-shadow: 5px 5px blue;
+}
+
+@keyframes blinker {
+    50% { opacity: 0; }
+}
+
+/* 나무위키식 목차 스타일 (하지만 끔찍한 색상) */
+.wiki-section {
+    background-color: rgba(0, 0, 0, 0.8);
+    border: 2px solid #00ff00;
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+.wiki-heading {
+    border-bottom: 3px dashed pink;
+    color: white;
+    font-family: "바탕", serif;
+}
+
+.wiki-heading a {
+    font-size: 10px;
+    color: gray;
+    text-decoration: none;
+}
+
+.wiki-body {
+    color: #00ff00;
+    line-height: 2;
+}
+
+.wiki-body a {
+    color: skyblue;
+    text-decoration: none;
+}
+
+.wiki-body a:hover {
+    color: red;
+    background-color: yellow;
+}
+
+/* 미친 여백 */
+.annoying-space {
+    height: 400px; /* 스크롤 내리다 지치게 만듦 */
+    background: repeating-radial-gradient(circle, black, black 10px, gray 10px, gray 20px);
+    opacity: 0.2;
+}
+
+.micro-text {
+    font-size: 5px;
+    line-height: 1;
+    letter-spacing: -1px;
+}
+
+.epilepsy-box {
+    animation: rainbow 0.5s infinite;
+    padding: 10px;
+    font-family: "굴림", "Gulim", sans-serif;
+}
+
+@keyframes rainbow {
+    0% { background-color: red; color: yellow; }
+    33% { background-color: lime; color: purple; }
+    66% { background-color: blue; color: white; }
+    100% { background-color: red; color: yellow; }
+}
+
+.fake-link {
+    color: blue;
+    text-decoration: underline;
+    font-size: 20px;
+    background-color: white;
+    padding: 10px;
+}
+.fake-link:hover {
+    color: transparent;
+}
+/* 가짜 에러(블루스크린) 화면 스타일 */
+#fake-error {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: blue;
+    color: white;
+    font-family: '굴림', 'Gulim', sans-serif;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* 화면 숨김용 클래스 */
+.hidden {
+    display: none !important;
+}
+/* ☠️ 최종 폭주 2단계 전용 스타일 ☠️ */
+
+/* 미친듯이 흔들리고 색이 반전되는 글리치 모드 */
+.glitch-mode {
+    animation: screen-shake 0.1s infinite !important;
+    filter: hue-rotate(90deg) contrast(300%) saturate(200%) invert(100%);
+}
+
+/* 화면 붕괴 애니메이션 (기존의 180도 뒤집힘 유지) */
+@keyframes screen-shake {
+    0% { transform: rotate(180deg) scale(-1, 1) translate(5px, 2px) skewX(20deg); }
+    20% { transform: rotate(180deg) scale(-1, 1) translate(-3px, -5px) skewX(-20deg); }
+    40% { transform: rotate(180deg) scale(-1, 1) translate(5px, 0px) skewX(10deg); }
+    60% { transform: rotate(180deg) scale(-1, 1) translate(-2px, 5px) skewY(10deg); }
+    80% { transform: rotate(180deg) scale(-1, 1) translate(5px, -2px) skewX(-20deg); }
+    100% { transform: rotate(180deg) scale(-1, 1) translate(-5px, 2px) skewY(-10deg); }
+}
+
+/* 쏟아지는 치명적 오류 창 */
+.fatal-error-box {
+    position: fixed;
+    background-color: #ff0000;
+    color: #ffffff;
+    border: 5px solid #8b0000;
+    font-family: "Courier New", Courier, monospace;
+    padding: 15px;
+    z-index: 10000;
+    box-shadow: 10px 10px 0px rgba(0,0,0,0.8);
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    pointer-events: none; /* 클릭 방해 안 하게 */
+}
+
+/* CRT 모니터 스캔라인 효과 (화면 텍스처 깨짐) */
+.scanlines {
+    position: fixed;
+    top: 0; left: 0; width: 100vw; height: 100vh;
+    background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0) 50%, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.5));
+    background-size: 100% 4px;
+    z-index: 9998;
+    pointer-events: none;
+}
